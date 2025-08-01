@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="js位置随机飘动的图片广告，鼠标悬浮上去，将不再上下左右漂移，而且有按钮关闭广告。" />
+    <title>弥勒古城小学</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/same.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.vbs.css">
+</head>
+<body>
+    
+   
+    <div class="tub" align="left"><img style="margin-left: 150px;margin-top: 25px;" src="images/index1.png" width="600" height="140" alt=""/><a href="login.html"><div align="right" class="denglu"><img src="images/index2.png" width="28" height="24" alt=""/>登录</div></a></div>
+	<!--导航栏-->
+	<div class="quanbu">
+        <div id="wzsse" style="position:absolute;">
+            <div style="text-align:right;cursor:pointer;" id="closepiaofu">关闭</div>
+            <a href="index.html" target="_blank"><img src="images/index1.png" border="0" width="290" height="70" /></a>
+        </div>
+        
+<div class="main">
+    <!--头部-->
+    <div class="header">
+        <div class="head-nav">
+            <div class="head-nav-con clearFloat">
+                <ul>
+                    <li class="drop-down"><a href="index.html">首页</a>
+						<ul class="drop-down-content"></ul>
+					</li>
+                   
+                    <li class="drop-down"><a href="xxgk.html">学校概况</a>
+                        <ul class="drop-down-content">
+                            <li><a href="xxjj.html">学校简介</a></li>
+                            <li><a href="xsfc.html">学生风采</a></li>
+                            <li><a href="jsfc.html">教师风采</a></li>
+                            
+                      </ul>
+                    </li>
+					<li class="drop-down"><a href="tiyuhuodong.html">特色活动</a>
+                        <ul class="drop-down-content">
+                            <li><a href="tiyuhuodong.html">体育活动</a></li>
+                            <li><a href="kehoukuodong.html">课后活动</a></li>
+                            <li><a href="lyetjhd.html">儿童节活动</a></li>
+                        </ul>
+                    </li>   
+					 <li class="drop-down"><a href="xwzx-jydd.html">新闻中心</a>
+                        <ul class="drop-down-content">
+                           
+                            <li><a href="xwzx-jydd.html">教育督导</a></li>
+                            <li><a href="xwzx-jxgz.html">教学工作</a></li>
+                         
+                        </ul>
+                    </li>
+					 <li class="drop-down"><a href="lsxy-ljfl.html">绿色校园</a>
+                        <ul class="drop-down-content">
+                            <li><a href="lsxy-ljfl.html">垃圾分类活动</a></li>
+                            <li><a href="stwmjy.html">生态文明教育</a></li>
+                            <li><a href="lssjhd.html">绿色实践活动</a></li>
+                           
+                        </ul>
+                    </li>
+                    </ul>
+            </div>
+        </div>
+    </div>
+</div>
+	
+<div class="imgBox">
+    <img class="img-slide img1" src="images/index3.jpg" alt="1">
+	 <img class="img-slide img2" src="images/index4.jpg" alt="2">
+    <img class="img-slide img3" src="images/index5.jpg" alt="3">
+</div>
+
+	
+<div class="width-1160 padding-20 margin-top-10 xztlj">
+    <div class="ztmore fl"><a href="#" onfocus="undefined"><img src="images/index13.jpg"></a> </div>    <ul class="fl">
+        <li>
+              <a href="https://www.12371.cn/dsxx/" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 36564) " target="_blank"><img src="images/index6.jpg" width="110px;" height="70px;">
+              <p>党史学习教育专题网</p>
+              </a>
+       </li>
+        <li>
+              <a href="https://www.12371.cn/cxsm/" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 36374)" target="_blank"><img src="images/index7.png" width="110px;" height="70px;">
+              <p>主题教育专题网</p>
+              </a>
+       </li>
+        <li>
+              <a href="http://theory.people.com.cn/n1/2021/0209/c40531-32026497.html" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 36614)" target="_blank"><img src="images/index8.JPG" width="110px;" height="70px;">
+              <p>理论学习指引</p>
+              </a>
+       </li>
+        <li>
+              <a href="http://news.cnr.cn/native/gd/20171103/t20171103_524010705.shtml" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17243)" target="_blank"><img src="images/index9.JPG" width="110px;" height="70px;"> 
+              <p>学习宣传贯彻党的十九大精神</p>
+              </a>
+       </li>
+        
+    </ul></div><!--内容部分-->
+    <div class="width-1200 margin-top-10 cleafix " ><!--新闻-->
+        <div class="news fl">
+        <div class="news_nr cleafix"><!--左边焦点图--><div id="box" class="cleafix fl">
+        <div class="prev"></div>
+        <div class="next"></div>
+        <ul class="bigUl">
+        <li style="z-index: 24; opacity: 1;"><a href="#" target="_blank" title="弥勒古城小学表彰大会"><img src="images/y1.jpeg"></a> </li>
+        <li style="z-index: 25; opacity: 1;"><a href="#" target="_blank" title="庆建党百年，教育实践活动"><img src="images/y2.jpeg"></a> </li>
+        <li style="z-index: 22; opacity: 1;"><a href="#" target="_blank" title="弥勒市古城小学党支部开展 “提能促发展”，“我为群众办实事” 党史学习教育实践活动... "><img src="images/y3.jpeg"></a> </li>
+        <li style="z-index: 23; opacity: 1;"><a href="#" target="_blank" title="业精于勤，行成于思——古城小学2020年春季学期教学常规检查简报..."><img src="images/y4.jpeg"></a> </li>
+        </ul>
+        <ul class="numberUl">
+        <li class=""><a href="javascript:;" onfocus="undefined">1</a>
+        </li><li class="night"><a href="javascript:;" onfocus="undefined">2</a>
+        </li><li class=""><a href="javascript:;" onfocus="undefined">3</a>
+        </li><li class=""><a href="javascript:;" onfocus="undefined">4</a>
+         </li>
+        </ul>
+        <div class="margin-top-10">
+        <ul class="textUl">
+         <li style="display: none;">
+            <h3><a href="#" target="_blank" title="弥勒古城小学表彰大会...">弥勒古城小学表彰大会...</a></h3>
+            <div class="xll">
+                                                           <span class="time">2022-05-09</span>
+                                                            <span class="lal"><span id="dynclicks_u6_30499" name="dynclicks_u6_30499">695</span></span>
+            </div>
+            <p>​金秋九月，秋风送爽，在这充满收获和放飞梦想的季节里，古城小学于2021年9月22日上午，在学校足球场上举行开学仪式暨表彰大会。...</p>
+        </li>
+         <li style="display: block;">
+            <h3><a href="#" target="_blank" title="庆建党百年,主体教育实践活动...">庆建党百年，主体教育实践活动</a></h3>
+            <div class="xll">
+                                                           <span class="time">2022-01-18</span>
+                                                            <span class="lal"><span id="dynclicks_u6_30198" name="dynclicks_u6_30198">638</span></span>
+            </div>
+            <p>为庆祝中国共产党成立100周年，深入贯彻落实习近平总书记党史学习教育动员大会精神。...</p>
+        </li>
+         <li style="display: none;">
+            <h3><a href="#" target="_blank" title="弥勒市古城小学党支部开展 “提能促发展”，“我为群众办实事” 党史学习教育实践活动... ">弥勒市古城小学党支部开展...</a></h3>
+            <div class="xll">
+                                                           <span class="time">2021-11-26</span>
+                                                            <span class="lal"><span id="dynclicks_u6_29953" name="dynclicks_u6_29953">2314</span></span>
+            </div>
+            <p>为更进一步深入贯彻落实党史学习专题教育活动，开展“我为群众办实事”实践教育活动，古城小学党支部有序开展各项活动。一、我为群众办实事，维护校园周边环境卫生 ...</p>
+        </li>
+         <li style="display: none;">
+            <h3><a href="#" target="_blank" title="业精于勤，行成于思——古城小学2020年春季学期教学常规检查简报...">业精于勤，行成于思...</a></h3>
+            <div class="xll">
+                                                           <span class="time">2021-09-26</span>
+                                                            <span class="lal"><span id="dynclicks_u6_29659" name="dynclicks_u6_29659">3803</span></span>
+            </div>
+            <p>​业精于勤，用来鞭策教书育人职业再也合适不过了。教学常规工作确实需要勤，勤于用心做班导工作，勤于认真备课，勤于批改作业，勤于实践，勤于反思，才能把学与教学工作做精细，做好！...</p>
+        </li>
+        </ul></div><script>_showDynClickBatch(['dynclicks_u6_30499','dynclicks_u6_30198','dynclicks_u6_29953','dynclicks_u6_29659'],[30499,30198,29953,29659],"wbnews", 1425396501)</script>
+        </div><!--右边新闻动态-->
+    <div class="nes_dt fl cleafix">
+    <ul class="xx_bt ">
+    <li style="background-color: #2d6aaf;width: 80px;text-align: center;" class="active">学校要闻 </li>
+    <li style="background-color: #2d6aaf;width: 80px;text-align: center;margin-top: 5px;">弥勒新闻 </li>
+    </ul>
+    <div class="bt"><a class="fr" href="xwzx-jydd.html" target="_blank" onfocus="undefined" style="font-weight: 600;">进入新闻网</a></div>
+    
+    <div class="dxx_nv"><ul class="nes_dta">
+    <li><span class="fr hui">2022-06-02</span> <a href="https://mp.weixin.qq.com/s/rqPqFHpLHWGXx8v8nTvEkw" target="_blank" title="弥勒市古城小学开展“庆祝六一儿童节 少年儿童心向党”主题教育实践活动">弥勒市古城小学开展“庆祝六一儿童节 少年儿童心向党”活动</a></li>
+    <li><span class="fr hui">2022-06-02</span> <a href="https://mp.weixin.qq.com/s/cfx-oswxmAdWynd8Usa7fQ" target="_blank" title="双减筑梦 提速铸魂——弥勒市古城小学五年级实践活动简讯">双减筑梦 提速铸魂——弥勒市古城小学五年级实践活动简讯</a></li>
+    <li><span class="fr hui">2022-05-16</span> <a href="https://mp.weixin.qq.com/s/1N5zEmd1SBu_y9HL0brqMQ" target="_blank" title="珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动">珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动</a></li>
+    <li><span class="fr hui">2022-04-25</span> <a href="https://mp.weixin.qq.com/s/kaSKKsnc7PZI11qLWTOGJA" target="_blank" title="喜迎十二大 书香润古城”——弥勒市古城小学世界读书日活动">喜迎十二大 书香润古城”——弥勒市古城小学世界读书日活动</a></li>
+    <li><span class="fr hui">2022-04-18</span> <a href="https://mp.weixin.qq.com/s/tpZOpYODBRDCu_lAECxe2g" target="_blank" title="人间最美四月天 古城教学姹紫嫣">人间最美四月天 古城教学姹紫嫣</a></li>
+    <li><span class="fr hui">2022-03-21</span> <a href="https://mp.weixin.qq.com/s/fakLjsmGTbFD0sAL229Scg" target="_blank" title="同磨共研 促进成长">同磨共研 促进成长</a></li>
+    <li style="border-bottom:none;"><span class="fr hui">2022-03-02</span> <a href="https://mp.weixin.qq.com/s/A5w2kMsXVQ_mPSBeZ9L1hQ" target="_blank" title="弥勒市教体局张伟局长到古城小学指导工作">弥勒市教体局张伟局长到古城小学指导工作</a></li>
+   
+    </ul><script>_showDynClickBatch(['dynclicks_u7_30627','dynclicks_u7_30626','dynclicks_u7_30625','dynclicks_u7_30623','dynclicks_u7_30622','dynclicks_u7_30616','dynclicks_u7_30615'],[30627,30626,30625,30623,30622,30616,30615],"wbnews", 1425396501)</script>
+    <ul class="nes_dta" style="display:none">
+    <li><span class="fr hui">2022-06-02</span> <a href="https://m.yunnan.cn/system/2022/06/05/032121081.shtml" target="_blank" title="云南弥勒：5000亩石漠化荒山喜采“致富果”">云南弥勒：5000亩石漠化荒山喜采“致富果”</a></li>
+    <li><span class="fr hui">2022-06-02</span> <a href="http://www.yn.xinhuanet.com/original/2022-06/04/c_1310606665.htm" target="_blank" title="云南弥勒：夏日荷花开 花间鸟栖息">云南弥勒：夏日荷花开 花间鸟栖息</a></li>
+    <li><span class="fr hui">2022-06-01</span> <a href="https://m.baidu.com/sf_baijiahao/s?id=1733981915464886269&wfr=spider&for=pc&sa=vs_ob_realtime " target="_blank" title="弥勒通报！10男 14女">弥勒通报！10男 14女</a></li>
+    <li><span class="fr hui">2022-06-01</span> <a href="https://m.thepaper.cn/newsDetail_forward_18317685" target="_blank" title="弥勒新哨镇通告！">弥勒新哨镇通告！</a></li>
+    <li><span class="fr hui">2022-06-01</span> <a href="https://k.sina.cn/article_7181039497_1ac05f78902700z3t1.html?from=news&subch=onews" target="_blank" title="云南弥勒：全面“疏通”“体检”水利基础助力生产">云南弥勒：全面“疏通”“体检”水利基础助力生产</a></li>
+    <li><span class="fr hui">2022-05-30</span> <a href="https://k.sina.cn/article_7181039497_1ac05f78902700z3f1.html?from=news&subch=onews" target="_blank" title="弥勒这个镇，点绿成“金”！">弥勒这个镇，点绿成“金”！......</a></li>
+    <li style="border-bottom:none;"><span class="fr hui">2022-05-30</span> <a href="https://3g.163.com/dy/article/H8L956ON0550B6VI.html?spss=adap_pc" target="_blank" title="速看！事关端午假期">速看！事关端午假期</a></li>
+   
+    </ul><script>_showDynClickBatch(['dynclicks_u8_30624','dynclicks_u8_30618','dynclicks_u8_30608','dynclicks_u8_30607','dynclicks_u8_30604','dynclicks_u8_30599','dynclicks_u8_30597'],[30624,30618,30608,30607,30604,30599,30597],"wbnews", 1425396501)</script>
+    
+    </div></div>
+    
+    </div></div><!--通知公告-->
+    <div class="tzgg cleafix fr">
+        <div id="colee" style="overflow:hidden;height: 350px;width:100%;" >
+            <div id="colee1">
+                <p>疫情严格防控工作，开学前疫情防控应急处置工作</p>
+                <p>庆祝六一儿童节 少年儿童心向党</p>
+                <p>弥勒古城小学五年级实践活动，“双减筑梦 提速铸魂”</p>
+                <p>“珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动</p>
+                <p>“喜迎二十大 书香润古城”——弥勒市古城小学世界读书日活动</p>
+                <p>弥勒市教体局张伟局长到古城小学指导</p>
+                <p>“凝心共筑梦，蓄力新学期”——弥勒古城小学2022年春节学期校本培训</p>
+                <p>立足常规抓教学，深入检查促提升</p>
+                <p>疫情严格防控工作，开学前疫情防控应急处置工作</p>
+                <p>庆祝六一儿童节 少年儿童心向党</p>
+                <p>弥勒古城小学五年级实践活动，“双减筑梦 提速铸魂”</p>
+                <p>“珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动</p>
+                <p>“喜迎二十大 书香润古城”——弥勒市古城小学世界读书日活动</p>
+                <p>弥勒市教体局张伟局长到古城小学指导</p>
+                <p>“凝心共筑梦，蓄力新学期”——弥勒古城小学2022年春节学期校本培训</p>
+                <p>立足常规抓教学，深入检查促提升</p>
+                <p>疫情严格防控工作，开学前疫情防控应急处置工作</p>
+                <p>庆祝六一儿童节 少年儿童心向党</p>
+                <p>弥勒古城小学五年级实践活动，“双减筑梦 提速铸魂”</p>
+                <p>“珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动</p>
+                <p>“喜迎二十大 书香润古城”——弥勒市古城小学世界读书日活动</p>
+                <p>弥勒市教体局张伟局长到古城小学指导</p>
+                <p>“凝心共筑梦，蓄力新学期”——弥勒古城小学2022年春节学期校本培训</p>
+                <p>立足常规抓教学，深入检查促提升</p>
+                <p>疫情严格防控工作，开学前疫情防控应急处置工作</p>
+                <p>庆祝六一儿童节 少年儿童心向党</p>
+                <p>弥勒古城小学五年级实践活动，“双减筑梦 提速铸魂”</p>
+                <p>“珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动</p>
+                <p>“喜迎二十大 书香润古城”——弥勒市古城小学世界读书日活动</p>
+                <p>弥勒市教体局张伟局长到古城小学指导</p>
+                <p>“凝心共筑梦，蓄力新学期”——弥勒古城小学2022年春节学期校本培训</p>
+                <p>立足常规抓教学，深入检查促提升</p>
+                <p>疫情严格防控工作，开学前疫情防控应急处置工作</p>
+                <p>庆祝六一儿童节 少年儿童心向党</p>
+                <p>弥勒古城小学五年级实践活动，“双减筑梦 提速铸魂”</p>
+                <p>“珍爱生命 警钟长鸣”——弥勒古城小学开展防震演练活动</p>
+                <p>“喜迎二十大 书香润古城”——弥勒市古城小学世界读书日活动</p>
+                <p>弥勒市教体局张伟局长到古城小学指导</p>
+                <p>“凝心共筑梦，蓄力新学期”——弥勒古城小学2022年春节学期校本培训</p>
+                <p>立足常规抓教学，深入检查促提升</p>
+            </div>
+            <div id="colee2"></div>
+            </div>
+
+      
+        </div>
+    
+    
+    </div>
+    
+    <!--快速通道-->
+    <div class="kstd width-1160 padding-20 margin-top-10 bjb cleafix">
+       <ul class="kstd_fr fl">
+        
+     <li><a href="#" title="教学管理" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17165)" target="_blank"><img src="images/icona2_03.png" border="0"> 
+    <p>教学管理</p></a></li>
+    <li><a href="#" title="办公平台" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17166)" target="_blank"><img src="images/icona1_03.png" border="0"> 
+    <p>办公平台</p></a></li>
+    <li><a href="#" title="图书馆" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17167)" target="_blank"><img src="images/icona3_03.png" border="0"> 
+    <p>图书馆</p></a></li>
+    <li><a href="#" title="资产管理" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17173)" target="_blank"><img src="images/icona9_03.png" border="0"> 
+    <p>资产管理</p></a></li>
+    <li><a href="#" title="信息公开" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17170)" target="_blank"><img src="images/icona6_03.png" border="0"> 
+    <p>信息公开</p></a></li>
+    <li><a href="#" title="继续教育" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17171)" target="_blank"><img src="images/icona7_03.png" border="0"> 
+    <p>继续教育</p></a></li>
+    <li><a href="https://www.cnzrc.com/" title="人才引进" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17172)" target="_blank"><img src="images/icona8_03.png" border="0"> 
+    <p>人才引进</p></a></li>
+    <li><a href="#" title="网络服务" onclick="_addDynClicks(quot,wbimage,quot, 1425396501, 17174)" target="_blank"><img src="images/icona10_03.png" border="0"> 
+    <p>网络服务</p></a></li>
+    <li><a href="https://www.icourse163.org/" title="精品课程" onclick="_addDynClicks(quot,wbimage&quot, 1425396501, 17175)" target="_blank"><img src="images/icona11_03.png" border="0"> 
+    <p>精品课程</p></a></li>
+    <li><a href="https://www.icourse163.org/" title="教学资源" onclick="_addDynClicks(quot,wbimage&quot, 1425396501, 17176)" target="_blank"><img src="images/icona12_03.png" border="0"> 
+    <p>教学资源</p></a></li>
+    <li><a href="#" title="友情链接" onclick="_addDynClicks(quot,wbimage&quot, 1425396501, 36384)" target="_blank"><img src="images/icon-yqlj.png" border="0"> 
+    <p>友情链接</p></a></li>
+    </ul></div>
+	
+	</div>
+	<div class="di">
+		
+	<div class="erweima"><img src="images/index10.jpg" width="80px;" height="80px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="images/index11.jpg" width="80px;" height="80px;"></div>
+	<div style="margin-top: 30px" class="di1"><h1>Copyright©2003-2014 All Rights Reserved.&nbsp;&nbsp;&nbsp;</h1></div>
+	
+   <div class="di1"><h3>地址：云南省弥勒市古城小学 &nbsp;邮编：652399</h3></div>
+		<div class="di1"><h2>弥勒古城小学版权所有</h2></div>
+		
+	</div>  
+</body>
+</html>
+<script type="text/javascript" src="js/index.js"></script>
+<script type="text/javascript" src="js/gy.js"></script>
+<script type="text/javascript" src="js/ImageSlide.js"></script>
+<script type="text/javascript" src="js/prototype.js"></script>
+<script type="text/javascript" src="js/same.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript" src="js/jquery-1.4.2.min.js"></script>
+<script type="text/javascript" src="js/floatadv.js"></script>
+
+<script type="text/javascript">
+    window.load = $(".rq").eq(0).show()
+    //      大banner
+                new ImageSlide({
+                    project:"#focusImage",
+                    content:".contents li",
+                    tigger:".triggers a",
+                    dot:".icon-dot a",
+                    watch:".link-watch",
+                    auto:!0,
+                    hide:!0
+                })
+                
+                  $(".icon-dot a").hover(function(){
+                    $(this).find(".rq").show();
+                  },function(){
+                    $(this).find(".rq").hide();
+                  })
+                  
+                  
+                   $(".xx_bt li").hover(function(){
+                      $(this).addClass("active").siblings().removeClass("active");
+                      var index=$(this).index();
+                      $(".dxx_nv ul").eq(index).show().siblings().hide()
+                   })
+    
+    
+                   $(".xx_bt1 li").hover(function(){
+                      $(this).addClass("active").siblings().removeClass("active");
+                      var index=$(this).index();
+                      $(".dxx_nv1 ul").eq(index).show().siblings().hide()
+                   })
+    
+    
+                //  小焦点图
+                window.onload = function()
+                  {
+                      var oBox = document.getElementById('box');
+                      var oPrev = getByClass(oBox,'prev')[0];
+                      var oNext = getByClass(oBox,'next')[0];
+                      var oBigUl = getByClass(oBox,'bigUl')[0];
+                      var aLiBig = oBigUl.getElementsByTagName('li');
+                      var oNumUl = getByClass(oBox,'numberUl')[0];
+                      var aLiNumber = oNumUl.getElementsByTagName('li');
+                      var oTextUl = getByClass(oBox,'textUl')[0];
+                      var aLiText = oTextUl.getElementsByTagName('li');
+                      var nowZindex = 1;
+                      var now = 0;
+                      function tab()
+                      {
+                           for(var i=0; i<aLiNumber.length; i++)
+                              {
+                                  aLiNumber[i].className = '';
+                              }
+                              aLiNumber[now].className = 'night';
+                              
+                          aLiBig[now].style.zIndex = nowZindex++;
+                          aLiBig[now].style.opacity = 0;
+                          startMove(aLiBig[now],'opacity',100);
+                          for(var i=0; i<aLiText.length; i++)
+                          {
+                              aLiText[i].style.display = 'none';
+                          }
+                          aLiText[now].style.display = 'block'
+                          
+                      }
+                      
+                      for(var i=0; i<aLiNumber.length; i++)
+                      {
+                          aLiNumber[i].index = i;
+                          aLiNumber[i].onclick = function()
+                          {
+                             
+                              if(this.index==now)return;
+                              now = this.index;
+                             
+                              tab();
+                          }
+                      }
+                      oNext.onmouseover = oPrev.onmouseover = oBigUl.onmouseover = function()
+                      {
+                          startMove(oPrev,'opacity',100);
+                           startMove(oNext,'opacity',100)
+                      }
+                       oNext.onmouseout = oPrev.onmouseout = oBigUl.onmouseout = function()
+                      {
+                          startMove(oPrev,'opacity',0);
+                          startMove(oNext,'opacity',0)
+                      }
+                      oPrev.onclick = function()
+                      {
+                          now--
+                          if(now==-1)
+                          {
+                              now=aLiNumber.length-1;
+                          }
+                          tab();
+                      }
+                      
+                        oNext.onclick = function()
+                      {
+                          now++
+                          if(now==aLiNumber.length)
+                          {
+                              now=0;
+                          }
+                          tab();
+                      }
+                      
+                      var timer = setInterval(oNext.onclick,3000)
+                      oBox.onmouseover = function()
+                      {
+                          clearInterval(timer)
+                      }
+                      oBox.onmouseout = function()
+                      {
+                          timer = setInterval(oNext.onclick,3000)//改变速度修改3000 ，例如3000=3秒钟
+                      }
+                  }
+            </script>
+             <script type="text/javascript">
+                $(function() {
+                    $("#closepiaofu").click(function() {
+                        $("#wzsse").hide();
+                    });
+                })
+                var ad1 = new AdMove("wzsse", true);
+                ad1.Run();
+            </script>
+            <script>
+                var speed=30;
+                var colee2=document.getElementById("colee2");
+                var colee1=document.getElementById("colee1");
+                var colee=document.getElementById("colee");
+                colee2.innerHTML=colee1.innerHTML; //克隆colee1为colee2
+                function Marquee1(){
+                //当滚动至colee1与colee2交界时
+                if(colee2.offsetTop-colee.scrollTop<=0){
+                colee.scrollTop-=colee1.offsetHeight; //colee跳到最顶端
+                }else{
+                colee.scrollTop++
+                }
+                }
+                var MyMar1=setInterval(Marquee1,speed)//设置定时器
+                //鼠标移上时清除定时器达到滚动停止的目的
+                colee.onmouseover=function() {clearInterval(MyMar1)}
+                //鼠标移开时重设定时器
+                colee.onmouseout=function(){MyMar1=setInterval(Marquee1,speed)}
+                </script>
+          
