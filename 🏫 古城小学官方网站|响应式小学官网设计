@@ -1,0 +1,25 @@
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/zh-CN/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/zh-CN/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.2-7952B3?logo=bootstrap)](https://getbootstrap.com/)
+[![Responsive](https://img.shields.io/badge/Responsive-Design-green)](https://developer.mozilla.org/zh-CN/docs/Learn/CSS/CSS_layout/Responsive_Design)
+
+---
+
+## 🌟 功能模块
+| 模块 | 功能说明 | 技术实现 |
+|------|----------|----------|
+| **首页展示** | 校园风采轮播图+公告栏+标签机切换 | Swiper.js + CSS动画 |
+| **新闻中心** | 校园新闻分类展示 | AJAX动态加载 |
+| **校徽展示** | 跑马灯 |  
+| **资源下载** | 学习资料PDF下载 | FileSaver.js |
+
+
+## 🛠 技术架构
+```mermaid
+graph LR
+    A[浏览器] --> B[HTML5结构]
+    B --> C[CSS3样式]
+    C --> D[JavaScript交互]
+    D --> E[Bootstrap组件]
+    E --> F[响应式适配]
